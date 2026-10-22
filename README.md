@@ -162,19 +162,6 @@ Engineered a two-stage retrieval pipeline combining Pinecone vector search with 
 
 ## 💼 Experience
 
-### **Data Scientist Intern** · AI Thinking Labs
-`Dec 2025 – Feb 2026` · Remote
-
-Collaborated directly with the founder on technical research, RAG system design, and production readiness for an LLM-powered product.
-
-- Co-engineered **RAG LLM "Optima"** using FastAPI and React 18 for production deployment
-- Partnered on technical research and iterative code enhancements
-- Currently transitioning the system into a production-ready architecture
-
-`FastAPI` `React 18` `RAG` `LLM Engineering` `Research`
-
-<br/>
-
 ### **SDE Intern** · Wipro
 `June 2025 – August 2025` · Gurugram, Haryana
 
